@@ -120,6 +120,32 @@ li.completed span {
     transform: scale(1.05);
 }
 
+.edit {
+    margin-left: 10px;
+    margin-right: 7px;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.edit:hover {
+    transform: scale(1.05);
+}
+
+.edit-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    font-size: 18px;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+}
+
 @media (max-width: 600px) {
     body {
         padding: 10px;
